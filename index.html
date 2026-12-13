@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yola Wuro Hausa Development Association · Together for Community Progress</title>
+<meta name="description" content="A registered, community-led development association in Yola Town, Adamawa State, Nigeria, widening access to education, healthcare, social protection and livelihoods.">
+<meta property="og:title" content="Yola Wuro Hausa Development Association">
+<meta property="og:description" content="Together for Community Progress. Education, health, social protection and livelihoods in Wuro Hausa, Yola.">
+<meta property="og:image" content="assets/yola-water-tower.jpg">
+<meta name="theme-color" content="#0B5D2B">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="seal" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="95" fill="var(--seal-ground, #F8F6E7)"/>
+      <circle cx="100" cy="100" r="91" fill="none" stroke="currentColor" stroke-width="6"/>
+      <path id="seal-top" d="M 30,104 A 70,70 0 0 1 170,104" fill="none"/>
+      <path id="seal-bottom" d="M 17,100 A 83,83 0 0 0 183,100" fill="none"/>
+      <text font-family="Montserrat, sans-serif" font-weight="800" font-size="21" fill="currentColor" letter-spacing="0.5"><textPath href="#seal-top" startOffset="50%" text-anchor="middle">YOLA WURO HAUSA</textPath></text>
+      <text font-family="Montserrat, sans-serif" font-weight="800" font-size="19" fill="currentColor" letter-spacing="1"><textPath href="#seal-bottom" startOffset="50%" text-anchor="middle">DEVELOPMENT</textPath></text>
+      <path d="M26 96l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7z" fill="currentColor"/>
+      <path d="M174 96l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5-3.6-3.5 5-.7z" fill="currentColor"/>
+      <circle cx="100" cy="102" r="55" fill="currentColor"/>
+      <path d="M100 62 L141 97 Q100 92 59 97 Z" fill="var(--seal-ground, #F8F6E7)"/>
+      <rect x="72" y="96" width="56" height="35" fill="var(--seal-ground, #F8F6E7)"/>
+      <g fill="currentColor">
+        <circle cx="87" cy="108" r="5"/><circle cx="100" cy="104" r="6"/><circle cx="113" cy="108" r="5"/>
+        <path d="M81 131v-11a6 6 0 0 1 12 0v11z"/><path d="M93 131v-14a7 7 0 0 1 14 0v14z"/><path d="M107 131v-11a6 6 0 0 1 12 0v11z"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="bar">
+  <a class="wordmark" href="#top" aria-label="Yola Wuro Hausa Development Association, home">
+    <svg class="seal" aria-hidden="true"><use href="#seal"/></svg>
+    <span>Yola Wuro Hausa<br>Development Association</span>
+  </a>
+  <nav aria-label="Main" class="nav">
+    <ul class="nav__links" id="nav-links">
+      <li><a class="link" href="#about">About</a></li>
+      <li><a class="link" href="#programmes">Programmes</a></li>
+      <li><a class="link" href="#governance">Governance</a></li>
+      <li><a class="link" href="#contact">Contact</a></li>
+      <li class="nav__cta-sm"><a class="link" href="#your-part">Partner with us</a></li>
+    </ul>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <a class="button button--small nav__cta" href="#your-part">Partner with us</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__copy" data-reveal>
+      <h1 id="hero-title" class="display">Together for Wuro&nbsp;Hausa</h1>
+      <p class="hero__lead">Yola Wuro Hausa Development Association is a registered, community-led organisation in Yola Town, Adamawa State, opening the way to schooling, healthcare and a decent living for the families who need it most.</p>
+      <div class="hero__actions">
+        <a class="button" href="#your-part">Find your part</a>
+        <a class="link link--strong" href="#programmes">See our five programmes</a>
+      </div>
+      <p class="hero__reg">Registered with the Corporate Affairs Commission, No. 8616637, on 17 July 2025.</p>
+    </div>
+    <figure class="hero__bowl">
+      <div class="hero__rim"></div>
+      <div class="hero__photo shutter">
+        <img src="assets/yola-water-tower.jpg" width="719" height="776" alt="Yola's water tower, a giant painted calabash raised on white concrete arms against a clear blue sky." fetchpriority="high">
+      </div>
+    </figure>
+  </section>
+
+  <!-- ABOUT: WHO WE ARE -->
+  <section id="about" class="panel" aria-labelledby="about-title">
+    <div class="panel__left">
+      <h2 id="about-title" class="h2" data-reveal>Rooted in Wuro&nbsp;Hausa</h2>
+      <p class="panel__lead" data-reveal>We bring together residents, traditional and civic leaders, professionals, donors and development partners, and we pair direct help with local ownership, so that every project leaves Wuro Hausa stronger than it found it.</p>
+      <figure class="panel__photo bowl" data-reveal>
+        <img src="assets/jabbama-gate.jpg" width="719" height="720" alt="The twin arches of the Jabbama gate on a road into Yola, with a car passing beneath." loading="lazy">
+      </figure>
+    </div>
+    <div class="panel__right">
+      <div class="panel__block" data-reveal>
+        <h3 class="h3">Our mission</h3>
+        <p>To empower lives, foster inclusive growth and create lasting change within the Yola Wuro Hausa community through education, healthcare, social protection, sustainable livelihoods and community development.</p>
+      </div>
+      <div class="panel__block" data-reveal>
+        <h3 class="h3">Our vision</h3>
+        <p>A vibrant, healthy, educated and self-reliant community where every person has the opportunity, support and dignity to thrive and to give back.</p>
+      </div>
+      <div class="panel__block" data-reveal>
+        <h3 class="h3">What guides us</h3>
+        <ul class="bowl-list">
+          <li>Compassion and human dignity</li>
+          <li>Community ownership and inclusion</li>
+          <li>Integrity, transparency and accountability</li>
+          <li>Equity and non-discrimination</li>
+          <li>Partnership and collaboration</li>
+          <li>Sustainability and measurable impact</li>
+        </ul>
+      </div>
+      <a class="button button--gold" href="#programmes" data-reveal>See what we do</a>
+    </div>
+    <p class="panel__caption">Jabbama gate, Yola</p>
+  </section>
+
+  <!-- PROGRAMMES -->
+  <section id="programmes" class="pillars wrap" aria-labelledby="pillars-title">
+    <div class="pillars__intro" data-reveal>
+      <h2 id="pillars-title" class="h2">Our programmes</h2>
+      <p>Education, health, protection and income are planned together around each household, because a child stays in school when the family is healthy and earning.</p>
+      <h3 class="h3 pillars__who">Who we put first</h3>
+      <ul class="bowl-list">
+        <li>Out-of-school and at-risk children</li>
+        <li>Children who need help with school or health</li>
+        <li>Older persons and residents with chronic illness</li>
+        <li>Orphans, widows and persons with disabilities</li>
+        <li>Families displaced by the Boko Haram insurgency, and households in hardship</li>
+        <li>Young people and women looking for skills and work</li>
+      </ul>
+    </div>
+    <ul class="pillars__grid">
+      <li class="tile tile--wide" data-reveal>
+        <div class="tile__field tile__field--green"><div class="bowl"><img src="assets/learning-to-read-and-write.jpg" width="1600" height="1067" alt="Children seated on mats watch a teacher in a pink headscarf write on a board." loading="lazy"></div></div>
+        <h3 class="tile__name">Education for All</h3>
+        <p>Scholarships, uniforms, learning materials, mentoring, help to stay in school, literacy, digital learning and parents involved in the classroom.</p>
+      </li>
+      <li class="tile" data-reveal>
+        <div class="tile__field tile__field--gold"><div class="bowl"><img src="assets/a-woman-attends-a-health-education-session.jpg" width="1600" height="1200" alt="A mother holding her baby at a health education session in northern Nigeria." loading="lazy"></div></div>
+        <h3 class="tile__name">Community Health</h3>
+        <p>Medical outreaches, screening, eye care, referrals, prescribed medicines, health education and help enrolling in health insurance.</p>
+      </li>
+      <li class="tile" data-reveal>
+        <div class="tile__field tile__field--sand"><div class="bowl"><img src="assets/calabash-in-northern-nigeria.jpg" width="1600" height="1066" alt="Bundles of calabashes tied for market in northern Nigeria." loading="lazy"></div></div>
+        <h3 class="tile__name">Social Protection</h3>
+        <p>Targeted support for children, older persons, widows, orphans, displaced households, persons with disabilities and families in crisis.</p>
+      </li>
+      <li class="tile" data-reveal>
+        <div class="tile__field tile__field--leaf"><div class="bowl"><img src="assets/a-nigerian-tailor-at-work.jpg" width="1200" height="1600" alt="A tailor at a sewing machine beneath a row of patterned fabrics." loading="lazy"></div></div>
+        <h3 class="tile__name">Livelihoods</h3>
+        <p>Vocational training, enterprise development, financial literacy, cooperatives, market access and responsible microfinance referrals.</p>
+      </li>
+      <li class="tile" data-reveal>
+        <div class="tile__field tile__field--gold"><div class="bowl"><img src="assets/jimeta-modern-market.jpg" width="1200" height="1600" alt="Jimeta market from above, its street lined with hundreds of coloured umbrellas." loading="lazy"></div></div>
+        <h3 class="tile__name">Community Development</h3>
+        <p>Water, sanitation, environmental action, community facilities, civic engagement, peacebuilding and youth volunteering.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- HOW WE WORK -->
+  <section id="how" class="how wrap" aria-labelledby="how-title">
+    <div class="how__intro" data-reveal>
+      <h2 id="how-title" class="h2">How a project runs</h2>
+      <p>Every project moves through the same five stages, from the first conversation with ward leaders to the report a partner holds at the end. Each one defines a baseline, a target, a timeline and indicators we can check.</p>
+    </div>
+    <ol class="stages" data-reveal>
+      <li class="stage is-open">
+        <button class="stage__tab" aria-expanded="true" aria-controls="stage-1"><span>Listen</span></button>
+        <div class="stage__body" id="stage-1">
+          <h3 class="stage__name">Community assessment</h3>
+          <p>We sit with ward leaders, households, schools, health providers and community groups to name the most pressing needs and the people most eligible for help.</p>
+        </div>
+      </li>
+      <li class="stage">
+        <button class="stage__tab" aria-expanded="false" aria-controls="stage-2"><span>Design</span></button>
+        <div class="stage__body" id="stage-2">
+          <h3 class="stage__name">Programme design</h3>
+          <p>We set objectives, selection criteria, delivery partners, budget, safeguards, indicators and how the work will carry on after we step back.</p>
+        </div>
+      </li>
+      <li class="stage">
+        <button class="stage__tab" aria-expanded="false" aria-controls="stage-3"><span>Gather</span></button>
+        <div class="stage__body" id="stage-3">
+          <h3 class="stage__name">Resource mobilisation</h3>
+          <p>We raise money, skills and in-kind support from members, alumni, philanthropists, companies, government and development partners.</p>
+        </div>
+      </li>
+      <li class="stage">
+        <button class="stage__tab" aria-expanded="false" aria-controls="stage-4"><span>Deliver</span></button>
+        <div class="stage__body" id="stage-4">
+          <h3 class="stage__name">Transparent delivery</h3>
+          <p>We procure responsibly, verify every beneficiary, deliver through qualified teams and keep a complete record of each activity.</p>
+        </div>
+      </li>
+      <li class="stage">
+        <button class="stage__tab" aria-expanded="false" aria-controls="stage-5"><span>Learn</span></button>
+        <div class="stage__body" id="stage-5">
+          <h3 class="stage__name">Monitoring and learning</h3>
+          <p>We track outputs, outcomes and feedback, publish short partner reports, and carry the lessons into the next cycle.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- TARGETS -->
+  <section id="targets" class="targets wrap" aria-labelledby="targets-title">
+    <div class="targets__tall fig" data-reveal>
+      <p class="fig__num">500+</p>
+      <p class="fig__cap">community members we aim to bring into the association</p>
+    </div>
+    <div class="targets__side">
+      <div class="targets__head" data-reveal>
+        <h2 id="targets-title" class="h2 h2--small">Our first targets</h2>
+        <p>These are goals, not results. As each is met, we will publish it here as a verified achievement, with the evidence behind it.</p>
+      </div>
+      <div class="targets__pair">
+        <div class="targets__ink fig" data-reveal>
+          <p class="fig__num">100+</p>
+          <p class="fig__cap">orphans and widows supported</p>
+        </div>
+        <div class="targets__mid fig" data-reveal>
+          <p class="fig__num">50+</p>
+          <p class="fig__cap">young people trained in a trade</p>
+        </div>
+      </div>
+      <p class="targets__more" data-reveal>Also planned: care for <strong>25+ older members</strong> and <strong>10+ community projects</strong>.</p>
+    </div>
+  </section>
+
+  <!-- LIVE: FIND YOUR PART -->
+  <section id="your-part" class="part wrap" aria-labelledby="part-title">
+    <div class="part__pick" data-reveal>
+      <h2 id="part-title" class="h2">Find your part</h2>
+      <p>Tell us who you are and what you care about. We will show you how partners like you work with us, and draft the first email for you.</p>
+      <div class="choice" role="group" aria-labelledby="pick-role">
+        <p class="h3 choice__label" id="pick-role">I am</p>
+        <div class="choice__row" data-group="role">
+          <button type="button" aria-pressed="true" data-value="donor">An individual donor</button>
+          <button type="button" aria-pressed="false" data-value="company">A company</button>
+          <button type="button" aria-pressed="false" data-value="diaspora">Diaspora or alumni</button>
+          <button type="button" aria-pressed="false" data-value="professional">A professional</button>
+          <button type="button" aria-pressed="false" data-value="agency">Government or an agency</button>
+        </div>
+      </div>
+      <div class="choice" role="group" aria-labelledby="pick-pillar">
+        <p class="h3 choice__label" id="pick-pillar">I care most about</p>
+        <div class="choice__row" data-group="pillar">
+          <button type="button" aria-pressed="true" data-value="education">Education</button>
+          <button type="button" aria-pressed="false" data-value="health">Health</button>
+          <button type="button" aria-pressed="false" data-value="protection">Social protection</button>
+          <button type="button" aria-pressed="false" data-value="livelihoods">Livelihoods</button>
+          <button type="button" aria-pressed="false" data-value="development">Community development</button>
+        </div>
+      </div>
+    </div>
+    <div class="part__result" aria-live="polite" data-reveal>
+      <h3 class="part__title" id="part-result-title">Donors in Education</h3>
+      <p id="part-role">Sponsor a scholarship, a child's uniforms and books, or give to a restricted project grant that is spent only on the purpose you choose.</p>
+      <p id="part-pillar">In education that means scholarships, uniforms, learning materials, mentoring and help for vulnerable children to stay in school.</p>
+      <h4 class="part__sub">What every partner receives</h4>
+      <ul class="bowl-list">
+        <li>An agreed scope, budget, timeline, reporting and branding</li>
+        <li>Safeguarding obligations and evidence standards set out in advance</li>
+        <li>Implementation updates while the work runs</li>
+        <li>A close-out report sized to the project</li>
+      </ul>
+      <a class="button" id="part-mail" href="mailto:info@yolawurohausa.com?subject=Partnership%20enquiry">Email this to the office</a>
+    </div>
+    <div class="part__why" data-reveal>
+      <h3 class="h3">Why partners choose us</h3>
+      <dl>
+        <div><dt>Community access</dt><dd>Local leaders and trusted networks help find needs, mobilise people and follow up.</dd></div>
+        <div><dt>Targeted delivery</dt><dd>Clear eligibility rules send resources to the households that need them most.</dd></div>
+        <div><dt>Accountability</dt><dd>Approvals, beneficiary records, spending evidence and partner reports for every project.</dd></div>
+        <div><dt>Local sustainability</dt><dd>Services come with skills, community contribution and referral pathways that last.</dd></div>
+        <div><dt>An integrated approach</dt><dd>Education, health, protection and livelihoods are coordinated around each family.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- GOVERNANCE -->
+  <section id="governance" class="panel panel--alt" aria-labelledby="gov-title">
+    <div class="panel__left">
+      <h2 id="gov-title" class="h2" data-reveal>Accountable to the people we&nbsp;serve</h2>
+      <p class="panel__lead" data-reveal>A governing body sets policy, approves annual plans and budgets, safeguards our assets and monitors compliance. The Executive Director leads delivery through programme, finance, administration, monitoring and community engagement.</p>
+      <figure class="panel__photo bowl" data-reveal>
+        <img src="assets/central-mosque-yola.jpg" width="1600" height="1096" alt="The Central Mosque of Yola, with tall white minarets and green domes." loading="lazy">
+      </figure>
+    </div>
+    <div class="panel__right">
+      <div class="panel__block" data-reveal>
+        <h3 class="h3">Founding leadership</h3>
+        <dl class="people">
+          <div><dt>Dr. Mohammed Nasidi</dt><dd>Founder and Executive Director: leadership, partnerships, resource mobilisation and programme oversight.</dd></div>
+          <div><dt>Sheikh Ahmed Yusuf Sharif</dt><dd>Co-Founder and Chairman: governance, board direction and strategic supervision.</dd></div>
+          <div><dt>Alhaji Mohammed Saidu</dt><dd>Co-Founder and Secretary: corporate records, minutes, correspondence and filings.</dd></div>
+          <div><dt>Alhaji Faruk Umar</dt><dd>Co-Founder and Treasurer: budgets, financial controls, reporting and stewardship of funds.</dd></div>
+        </dl>
+      </div>
+      <div class="panel__block" data-reveal>
+        <h3 class="h3">How we keep account</h3>
+        <ul class="bowl-list">
+          <li>Annual work plans, approved budgets and written limits of authority</li>
+          <li>Approval, payment, record-keeping and reconciliation held by different people where practicable</li>
+          <li>Beneficiary registers, receipts, photographs and outcome evidence for every funded project</li>
+          <li>Regular financial and programme reports to the board, donors and partners</li>
+          <li>Safeguarding, complaints handling, conflict-of-interest disclosure and careful data management</li>
+        </ul>
+      </div>
+      <a class="button button--gold" href="#contact" data-reveal>Ask for our reports</a>
+    </div>
+    <p class="panel__caption">Central Mosque, Yola</p>
+  </section>
+
+  <!-- CTA BAND -->
+  <a class="band" id="band-cta" href="mailto:info@yolawurohausa.com?subject=I%20would%20like%20to%20partner%20with%20Yola%20Wuro%20Hausa%20Development%20Association">
+    <span class="band__line">Write to the office and we will plan a project in Wuro Hausa with you.</span>
+    <svg class="band__arrow" viewBox="0 0 48 48" aria-hidden="true"><path d="M12 36 36 12M16 12h20v20" fill="none" stroke="currentColor" stroke-width="4"/></svg>
+    <span class="band__word">Partner</span>
+  </a>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact wrap" aria-labelledby="contact-title">
+    <div class="coupon">
+      <div class="coupon__left">
+        <h2 id="contact-title" class="coupon__title">Write to the office</h2>
+        <address>
+          <p>No. 40/42 Lamido Ahmadu Road, adjacent to Modibbo Adama University Teaching Hospital, Yola Town, Adamawa State, Nigeria</p>
+          <p><a class="link" href="tel:+2348037588888">0803 758 8888</a><br><a class="link" href="mailto:info@yolawurohausa.com">info@yolawurohausa.com</a></p>
+        </address>
+      </div>
+      <form class="coupon__form" id="contact-form" action="mailto:info@yolawurohausa.com" method="post" enctype="text/plain">
+        <label class="sr-only" for="f-name">Your name</label>
+        <input id="f-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+        <label class="sr-only" for="f-email">Your email</label>
+        <input id="f-email" name="email" type="email" placeholder="Your email" autocomplete="email" required>
+        <label class="sr-only" for="f-org">Organisation (optional)</label>
+        <input id="f-org" name="organisation" type="text" placeholder="Organisation (optional)" autocomplete="organization">
+        <label class="sr-only" for="f-msg">How would you like to help?</label>
+        <textarea id="f-msg" name="message" rows="3" placeholder="How would you like to help?" required></textarea>
+        <button class="coupon__submit" type="submit">Send to the office</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <svg class="foot__mark" viewBox="0 0 1000 280" role="img" aria-label="Wuro Hausa">
+      <g font-family="Montserrat, sans-serif" font-weight="900" font-size="132" fill="#0B5D2B" letter-spacing="-4">
+        <rect x="0.0" y="78.4" width="103.1" height="201.6" fill="#D4AF37"/>
+        <text x="51.6" y="272" text-anchor="middle">W</text>
+        <rect x="107.1" y="0.0" width="103.1" height="280.0" fill="#F8F6E7"/>
+        <text x="158.7" y="272" text-anchor="middle">U</text>
+        <rect x="214.2" y="44.8" width="103.1" height="235.2" fill="#A9CB97"/>
+        <text x="265.8" y="272" text-anchor="middle">R</text>
+        <rect x="321.3" y="106.4" width="103.1" height="173.6" fill="#D4AF37"/>
+        <text x="372.9" y="272" text-anchor="middle">O</text>
+        <rect x="468.5" y="22.4" width="103.1" height="257.6" fill="#A9CB97"/>
+        <text x="520.0" y="272" text-anchor="middle">H</text>
+        <rect x="575.6" y="89.6" width="103.1" height="190.4" fill="#D4AF37"/>
+        <text x="627.1" y="272" text-anchor="middle">A</text>
+        <rect x="682.7" y="0.0" width="103.1" height="280.0" fill="#F8F6E7"/>
+        <text x="734.2" y="272" text-anchor="middle">U</text>
+        <rect x="789.8" y="61.6" width="103.1" height="218.4" fill="#A9CB97"/>
+        <text x="841.3" y="272" text-anchor="middle">S</text>
+        <rect x="896.9" y="33.6" width="103.1" height="246.4" fill="#D4AF37"/>
+        <text x="948.4" y="272" text-anchor="middle">A</text>
+      </g>
+    </svg>
+  <div class="foot__cols">
+    <div>
+      <h2 class="foot__h">The association</h2>
+      <ul>
+        <li><a class="link" href="#about">Who we are</a></li>
+        <li><a class="link" href="#programmes">Programmes</a></li>
+        <li><a class="link" href="#how">How we work</a></li>
+        <li><a class="link" href="#governance">Governance</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="foot__h">Get involved</h2>
+      <ul>
+        <li><a class="link" href="#your-part">Find your part</a></li>
+        <li><a class="link" href="#targets">Our targets</a></li>
+        <li><a class="link" href="#contact">Write to us</a></li>
+      </ul>
+    </div>
+    <div class="foot__contact">
+      <h2 class="foot__h">Office</h2>
+      <p>No. 40/42 Lamido Ahmadu Road, Yola Town, Adamawa State, Nigeria</p>
+      <p><a class="link" href="tel:+2348037588888">0803 758 8888</a><br><a class="link" href="mailto:info@yolawurohausa.com">info@yolawurohausa.com</a></p>
+    </div>
+    <div class="foot__contact">
+      <h2 class="foot__h">Registration</h2>
+      <p>Registered corporate body, Corporate Affairs Commission of Nigeria, No. 8616637, 17 July 2025.</p>
+    </div>
+  </div>
+  <p class="foot__credits">Photographs: Yola water tower and Jabbama gate, the association. From Wikimedia Commons and rawpixel: “Learning to read and write”, USAID, CC0; “A woman attends a health education session in northern Nigeria”, DFID, CC BY-SA 2.0; “Calabash In Northern Nigeria”, Hajjare, CC BY-SA 4.0; “A Nigerian tailor at work”, Okunola Femi, CC BY-SA 4.0; “Jimeta Modern market”, Kundushima Ben Isaac, CC BY-SA 4.0; “Central Mosque Yola”, Mr. Snatch, CC0.</p>
+  <div class="foot__last">
+    <p>© 2026 Yola Wuro Hausa Development Association. Together for Community Progress.</p>
+    <a class="button button--small button--gold" href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
